@@ -1,0 +1,78 @@
+
+
+.form-container {
+    background-image:url(pinterest.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: inherit;
+    padding: 50px;
+    margin: 40px; ;
+    border: 0cm;
+    border-radius: 4px;
+    position: relative;
+    color: white;
+    box-shadow: 0cm 5px 5px 5px black;
+}
+
+.close-icon {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+    font-weight: lighter;
+}
+
+.header-text {
+    justify-content: space-between;
+    color: #d9f291; 
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+
+.name-label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.input-field::placeholder {
+    color: #999;
+}
+
+.cta-button {
+    width: 100%;
+    background-color: #d9f291; 
+    color: #0b6b66;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+.cta-button:hover {
+    filter: brightness(0.9);
+}

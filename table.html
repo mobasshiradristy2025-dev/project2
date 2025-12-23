@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>table</title>
+    </head>
+    <style>
+        table {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        table,tr,td{
+            width: 600px;
+            height: 30px;
+            border: 2px solid black;
+            border-collapse: collapse;
+            text-align: center;
+
+        }
+        h5 { 
+            text-align: center;
+            margin-top: 50px;
+            font-size: 28px;
+        }
+    </style>
+    <body>
+        <h5>Table in HTML</h5>
+       
+        <table cellspacing="0">
+          <tr>
+            <td  rowspan="2">A</td>
+            <td>B</td>
+            <td rowspan="3">D</td>
+            <td colspan="2">E</td>
+            <td>F</td>
+        </tr>
+          <tr>
+            <td>C</td>
+            <td rowspan="2">G</td>
+            <td rowspan="2">H</td>
+            <td rowspan="2">I</td>
+        </tr>
+        <tr><td colspan="2">J</td>
+        </tr><tr>
+        <td colspan="3">K</td>
+        <td >L</td>
+        <td colspan="2">M</td>
+        </tr>
+        </table>
+    </body>
+</html>

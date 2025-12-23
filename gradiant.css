@@ -1,0 +1,15 @@
+body{
+    height: 100vh;
+    background-color: rgb(8, 8, 103);
+}
+
+
+h1{
+    color: rgb(8, 8, 103);
+     -webkit-text-stroke: 15px transparent;
+    background: linear-gradient(to right,red,white,rgba(235, 248, 86, 0.694));
+background-clip: text;
+    align :center;
+    font-size: 30vh;
+    font-weight: 600px;
+}
